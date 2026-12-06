@@ -1,0 +1,11 @@
+{
+    "cucumberautocomplete.syncfeatures": "src/features/*.feature",
+    "cucumberautocomplete.steps": [
+        "src/steps/*.step.{ts,js}"
+    ],
+    "cucumberautocomplete.pages": {
+        "BasePage" : "src/pages/*.page.{ts,js}"
+    },
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+}
