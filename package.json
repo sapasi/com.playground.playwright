@@ -1,9 +1,11 @@
 {
   "name": "com.playground.playwright",
   "version": "1.0.0",
-  "description": "",
+  "description": "To check the web element component with Playwright",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "bdd:test": "cross-env environment=test npx bddgen && cross-env environment=test npx playwright test --project=chromium"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/sapasi/com.playground.playwright.git"

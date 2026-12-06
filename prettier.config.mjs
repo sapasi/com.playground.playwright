@@ -1,3 +1,3 @@
 export default{
-    plugins : ["prettier-plugin-playwright"]
+    plugins : ["prettier-plugin-gherkin"]
 }
