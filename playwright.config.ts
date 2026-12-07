@@ -46,6 +46,7 @@ export default defineConfig({
     trace: "on-first-retry",
     screenshot: "on-first-failure",
     testIdAttribute: "data-testid",
+    headless: process.env.CI ? true : false,
   },
 
   /* Configure projects for major browsers */

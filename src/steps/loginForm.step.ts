@@ -1,4 +1,3 @@
-import { error } from "node:console";
 import { Given, When, Then } from "../fixtures/uiFixture";
 import { DataTable } from "playwright-bdd";
 
@@ -6,8 +5,8 @@ Given("I launch playwright playground home screen", async ({ uiFixture }) => {
   await uiFixture.login.launchURL();
 });
 
-Given("User scroll to see the Login Form section", async ({ uiFixture }) => {
-  await uiFixture.login.scrollToViewLoginLink();
+Given("User scroll to see the {string} section", async ({ uiFixture }, arg) => {
+  await uiFixture.login.scrollToViewLink(arg);
 });
 
 When("User click on {string} link", async ({ uiFixture }, arg) => {

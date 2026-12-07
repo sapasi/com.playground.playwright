@@ -2,18 +2,11 @@ import { type Page, type Locator, expect } from "@playwright/test";
 
 export class Login {
   private page: Page;
-  readonly loginFormLink: Locator;
   readonly userNameField: Locator;
   readonly passwordField: Locator;
 
   public constructor(page: Page) {
     this.page = page;
-    this.loginFormLink = this.page
-      .getByRole("link", {
-        name: "Login Form",
-        exact: true,
-      })
-      .first();
     this.userNameField = this.page.getByPlaceholder("Enter username", {
       exact: true,
     });
@@ -27,8 +20,14 @@ export class Login {
     await this.page.waitForLoadState("load");
   }
 
-  async scrollToViewLoginLink() {
-    await this.loginFormLink.scrollIntoViewIfNeeded();
+  async scrollToViewLink(linkName: string) {
+    let linkToValidate = this.page
+      .getByRole("link", {
+        name: linkName,
+        exact: true,
+      })
+      .first();
+    await linkToValidate.scrollIntoViewIfNeeded();
   }
 
   async clickOnLink(arg: string) {

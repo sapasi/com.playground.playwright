@@ -1,8 +1,9 @@
+@LoginForm
 Feature: To Perform Login Page validation
 
   Background: Launch Login Form Journey
     Given I launch playwright playground home screen
-    And User scroll to see the Login Form section
+    And User scroll to see the "Login Form" section
     When User click on "Login Form" link
 
   Scenario: To Perform Login with valid username and password

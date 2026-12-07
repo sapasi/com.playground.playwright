@@ -4,7 +4,9 @@
   "description": "To check the web element component with Playwright",
   "main": "index.js",
   "scripts": {
-    "bdd:test": "cross-env environment=test npx bddgen && cross-env environment=test npx playwright test --project=chromium"
+    "bdd:test": "cross-env environment=test npx bddgen && cross-env environment=test npx playwright test --project=chromium",
+    "bdd:loginForm": "cross-env environment=test npx bddgen --tags '@LoginForm' && cross-env environment=test npx playwright test --project=chromium",
+    "bdd:fileUpload": "cross-env environment=test npx bddgen --tags '@FileUpload' && cross-env environment=test npx playwright test --project=chromium"
   },
   "repository": {
     "type": "git",
